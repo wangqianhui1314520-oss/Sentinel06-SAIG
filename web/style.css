@@ -17,3 +17,10 @@ main{margin:auto;width:94%;max-width:1640px}.head{justify-content:space-between;
 dialog{width:min(92vw,750px);margin:auto;color:var(--light);max-height:90vh;overflow-y:auto}dialog::backdrop{background:#040913be}#content{padding:0 18px 18px}#content>img{width:100%;max-height:48vh;object-fit:contain}#content section{padding:12px;border-top:1px solid var(--line);overflow-wrap:anywhere}#content section img{width:115px;float:left;margin-right:14px}#content section::after{content:'';display:block;clear:both}#content textarea{margin-bottom:14px}
 @media(max-width:1000px){.layout{grid-template-columns:100%}.head{align-items:flex-start;flex-direction:column}.stage{height:42vh}aside{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.head{padding:14px 0}header{gap:9px}.bar{gap:8px;padding:8px 10px}}
 @media(max-width:710px){aside{display:block}.stage{height:34vh}header small,header em{display:none}header{height:52px}.buttons button,header button{font-size:12px;padding:8px 10px}h1{font-size:21px}.layout{gap:0}.bar{font-size:11px}#when{font-size:10px}.status{gap:5px}#film{padding:0 9px 10px}}
+
+/* —— 浅色主题（html[data-theme="light"]）：默认深色，可点「浅色/深色」切换 —— */
+html[data-theme="light"]{color-scheme:light;--a:#0b8672;--muted:#5a7086;--light:#14293c;--base:#eef3f8;--line:#cbd8e4;--panel:#ffffff;--hot:#b45309}
+html[data-theme="light"] body{background:#eef3f8;color:#14293c}
+html[data-theme="light"] header{background:#ffffff;border-bottom:1px solid #cbd8e4}
+html[data-theme="light"] article,html[data-theme="light"] .panel,html[data-theme="light"] dialog{background:#ffffff;border-color:#cbd8e4;color:#14293c}
+html[data-theme="light"] button,html[data-theme="light"] select,html[data-theme="light"] input{background:#ffffff;border-color:#c3d3e0;color:#274156}

@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>天枢 · 本地研判</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="mark"><svg viewBox="0 0 32 32"><path d="M16 1 30 9v14l-14 8-14-8V9z M2 9l14 8 14-8M16 17v14M9 5l14 8v8"/></svg></div><b>天枢 <small>SENTINEL</small></b><em id="serial"></em><div class="space"></div><span class="status">离线运行</span><button id="history">复核记录</button></header>
+<main>
+<section class="head"><div><h1 id="title"></h1><p id="caption"></p></div><div class="buttons"><button id="demo">载入示例</button><button id="import">＋ 导入静态图</button><input type="file" id="files" multiple hidden accept=".jpg,.jpeg,.png,.webp"><button class="primary" id="run">开始分析　→</button></div></section>
+<div id="notice" hidden></div>
+<div class="layout">
+<section>
+<article><div class="bar"><span class="led"></span><strong id="site">东门</strong><span id="when"></span><div class="space"></div><small id="origin">演示</small><button class="flat" id="clear">清空</button></div>
+<div class="stage" id="stage"><canvas id="scene"></canvas><div id="empty">拖入 JPG / PNG / WebP 静态图片</div></div>
+<div class="bar"><button class="flat" id="back">‹ 上一张</button><span id="number"></span><button class="flat" id="next">下一张 ›</button><div class="space"></div><label><input type="checkbox" id="show" checked> 标注</label><button class="flat" id="save">保存截图</button></div></article>
+<article class="sequence"><div class="bar"><strong>图片序列</strong><span id="seqinfo"></span><div class="space"></div><span id="progress"></span></div><div id="film"></div><div id="chart"></div></article>
+<article class="extras" id="context" hidden></article>
+</section>
+<aside>
+<article class="result"><div class="bar"><strong>研判结果</strong><div class="space"></div><span id="ms"></span></div><div id="stats"></div><div id="feedback"></div><div id="crops"></div><div class="buttons pad"><button id="review" class="primary">人工复核</button><button id="push">送综合看板</button><button id="csv">导出 CSV</button></div></article>
+<article class="config"><div class="bar"><strong>分析设置</strong><div class="space"></div><button id="restore" class="flat">恢复默认</button></div>
+<div class="form"><label>模拟点位<select id="camera"><option value="A">A · 东门</option><option value="B">B · 西门</option><option value="C">C · 广场</option><option value="D">D · 路口</option></select></label>
+<label id="intervalWrap">采样间隔 / 秒<input type="number" min=".1" max="600" step=".1" id="interval"></label><label class="wide">首张采集时间<input type="datetime-local" id="stamp" step="1"></label>
+<div id="opts"></div></div>
+<div class="pad buttons" id="region" hidden><button id="roi">绘制区域</button><button id="exclude">绘制白名单</button><button id="end" hidden>结束绘制</button><button id="cancel" hidden>取消</button></div>
+<div class="pad" id="tips"></div></article>
+</aside></div><footer>仅供人工复核 · 不作身份判断或自动处置 · 不使用真实监控图片 · 分析在本机完成，复核截图保存在本机</footer></main>
+<dialog id="modal"><div class="bar"><strong id="dialogTitle">人工复核</strong><div class="space"></div><button id="close">关闭</button></div><div id="content"></div></dialog>
+<div id="toast" hidden></div><script src="lab.js"></script></body></html>
